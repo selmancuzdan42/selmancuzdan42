@@ -1,4 +1,4 @@
-![root@s3lm4n](banner.png)
+![root@s3lm4n](banner.gif)
 
 # Selman Farisi Cüzdan
 
