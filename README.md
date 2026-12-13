@@ -2,7 +2,15 @@
 
 # Selman Farisi Cüzdan · `s3lm4n`
 
-[Portfolyo](https://selmancuzdan42.github.io) · [LinkedIn](https://www.linkedin.com/in/selman-c%C3%BCzdan) · [E-posta](mailto:selmanfarisicuzdan@gmail.com) · İstanbul
+<p align="center">
+  <a href="https://selmancuzdan42.github.io" title="Portfolyo"><img src="./icons/portfolio.svg" alt="" width="22" height="22" align="middle">&nbsp;Portfolyo</a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/selman-c%C3%BCzdan" title="LinkedIn"><img src="./icons/linkedin.svg" alt="" width="22" height="22" align="middle">&nbsp;LinkedIn</a>
+  &nbsp;&nbsp;
+  <a href="mailto:selmanfarisicuzdan@gmail.com" title="E-posta"><img src="./icons/mail.svg" alt="" width="22" height="22" align="middle">&nbsp;E-posta</a>
+  &nbsp;&nbsp;
+  <img src="./icons/location.svg" alt="" width="22" height="22" align="middle">&nbsp;İstanbul
+</p>
 
 12. sınıf öğrencisiyim. **PİTO EduBounty** bünyesinde web uygulama güvenliği üzerine çalışıyorum. Ulusal ve uluslararası CTF yarışmalarına katılıyor, çözümlerimi GitHub’da paylaşıyorum. Hedefim web ve mobil uygulama güvenliğinde uzmanlaşarak **Offensive Security Researcher** olmak.
 
@@ -81,6 +89,18 @@ Saha çalışmalarında elde ettiğim bulguları **CVSS v3.1** ile puanlıyor ve
 
 ## 📫 İletişim
 
-Projelerim veya CTF çözüm yazılarım hakkında konuşmak istersen [e-posta gönderebilirsin](mailto:selmanfarisicuzdan@gmail.com).
+<p align="center">
+  <a href="https://selmancuzdan42.github.io" title="Portfolyo"><img src="./icons/portfolio.svg" alt="Portfolyo" width="22" height="22" align="middle">&nbsp;selmancuzdan42.github.io</a>
+  &nbsp;&nbsp;
+  <a href="mailto:selmanfarisicuzdan@gmail.com" title="E-posta"><img src="./icons/mail.svg" alt="E-posta" width="22" height="22" align="middle">&nbsp;selmanfarisicuzdan@gmail.com</a>
+</p>
 
-[Portfolyo](https://selmancuzdan42.github.io) · [LinkedIn](https://www.linkedin.com/in/selman-c%C3%BCzdan) · [X (@Selmanc42)](https://x.com/Selmanc42) · [Instagram (@selman_cuzdan42)](https://instagram.com/selman_cuzdan42) · Discord `fellix__`
+<p align="center">
+  <a href="https://www.linkedin.com/in/selman-c%C3%BCzdan" title="LinkedIn"><img src="./icons/linkedin.svg" alt="LinkedIn" width="22" height="22" align="middle">&nbsp;Selman&nbsp;Cüzdan</a>
+  &nbsp;&nbsp;
+  <a href="https://x.com/Selmanc42" title="X"><img src="./icons/x.svg" alt="X" width="22" height="22" align="middle">&nbsp;@Selmanc42</a>
+  &nbsp;&nbsp;
+  <a href="https://instagram.com/selman_cuzdan42" title="Instagram"><img src="./icons/instagram.svg" alt="Instagram" width="22" height="22" align="middle">&nbsp;@selman_cuzdan42</a>
+  &nbsp;&nbsp;
+  <a href="https://selmancuzdan42.github.io/#iletisim" title="Discord"><img src="./icons/discord.svg" alt="Discord" width="22" height="22" align="middle">&nbsp;fellix__</a>
+</p>
