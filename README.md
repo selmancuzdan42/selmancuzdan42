@@ -1,100 +1,86 @@
-![root@s3lm4n](banner.gif)
+<img src="./banner.gif" alt="root@s3lm4n terminalinde whoami komutu ve İstanbul gece manzarası" width="100%">
 
-# Selman Farisi Cüzdan
+# Selman Farisi Cüzdan · `s3lm4n`
 
-Ofansif güvenlik araştırmacısı ve geliştirici. Mobil ve web uygulamalarında zafiyet
-avlıyorum, bulduklarımı CVSS ile raporluyorum, aradaki boşluklara kendi araçlarımı
-yazıyorum. İstanbul.
+[Portfolyo](https://selmancuzdan42.github.io) · [LinkedIn](https://www.linkedin.com/in/selman-c%C3%BCzdan) · [E-posta](mailto:selmanfarisicuzdan@gmail.com) · İstanbul
 
-🔗 **[selmancuzdan42.github.io](https://selmancuzdan42.github.io)**
+12. sınıf öğrencisiyim. **PİTO EduBounty** bünyesinde web uygulama güvenliği üzerine çalışıyorum. Ulusal ve uluslararası CTF yarışmalarına katılıyor, çözümlerimi GitHub’da paylaşıyorum. Hedefim web ve mobil uygulama güvenliğinde uzmanlaşarak **Offensive Security Researcher** olmak.
 
----
+Yazılım geliştirirken özellikle eğitim ve açık kaynak projelerine odaklanıyorum. [OpenClass](https://github.com/selmancuzdan42/openclass) ile okul laboratuvarlarındaki bilgisayarları yönetmeyi, [roboTR](https://github.com/selmancuzdan42/roboTR) ile Türkçe komutlarla robot programlamayı kolaylaştırmak istiyorum.
 
-## 🏆 Yarışma Dereceleri
+## 🏆 Yarışma derecelerim
 
-| | Yarışma | Kapsam | Yıl |
-|:--|:--|:--|:--|
-| **2.** | BeingWise CTF | Türkiye geneli | 2025 |
-| **2.** | ISUCTF | Üniversite | 2026 |
-| **3.** | İstanbul Ticaret Üniversitesi — Adli Bilişim Yarışması | Üniversite | 2026 |
-| **3.** | SKYDAYS CTF | Ulusal | 2026 |
-| **4.** | Liseler Arası Online Siber Güvenlik CTF — TSGK & GençTek | Türkiye geneli | 2025 |
+2025 ve 2026’da **7 yarışmada derece aldım**. Bunların beşinde ilk üçe girdim.
+
+| Derece | Yarışma | Kapsam | Yıl |
+|:---:|:---|:---|:---:|
+| 🥇 **1.** | **SKüp CTF** | Türkiye geneli | 2026 |
+| 🥈 **2.** | BeingWise CTF | Türkiye geneli | 2025 |
+| 🥈 **2.** | ISUCTF | Üniversite | 2026 |
+| 🥉 **3.** | Adli Bilişim Yarışması · İstanbul Ticaret Üniversitesi | Üniversite | 2026 |
+| 🥉 **3.** | SKYDAYS CTF | Türkiye geneli | 2026 |
+| **4.** | Liseler Arası Online Siber Güvenlik CTF · TSGK & GençTek | Türkiye geneli | 2025 |
 | **#95** | Hack The Box CTF | Dünya geneli | 2026 |
 
----
+[ISUCTF çözüm yazıları](https://github.com/selmancuzdan42/isuctfwriteup) · [PİTO CTF eğitim soruları](https://github.com/selmancuzdan42/PitoCTF-EgiticiSorular-)
 
-## 🎯 Odak Alanlarım
+## 🛡️ PİTO EduBounty deneyimim
 
-- **Web güvenliği** *(aktif alan)* — Aktif olarak rol aldığım alan. Web uygulamaları üzerine araştırma yapıyor, güvenlik açıklarını inceliyor ve bulduklarımı raporluyorum.
-- **Mobil güvenlik** *(hedef)* — APK statik/dinamik analiz, Frida hooking, SSL pinning bypass, native `.so` tersine mühendislik
-- **Bug bounty** — HackerOne ve Bugcrowd; web uygulama güvenliği
-- **Tersine mühendislik & adli bilişim** — PE/.NET/ELF, disk, memory, PCAP
-- **IoT / gömülü** — ESP32, LoRa, sensör entegrasyonu
+Pendik İTO Ticaret MTAL’in KOBİ’lere yönelik yürüttüğü eğitim odaklı **PİTO EduBounty** programına aktif olarak katılıyorum.
 
----
+Saha çalışmalarında elde ettiğim bulguları **CVSS v3.1** ile puanlıyor ve koordinatör onayıyla raporluyorum. Raporladığım bulgulardan biri 7,5 veya üzeri puan aldı.
 
-## 🛡️ Saha Deneyimi
+> Gizlilik taahhüdüm gereği kurum adlarını, sistem bilgilerini ve bulgu ayrıntılarını paylaşmıyorum.
 
-**PİTO EduBounty** — *Aktif katılımcı*
+## 🎯 Çalıştığım alanlar
 
-Pendik İTO Ticaret MTAL bünyesinde yürüyen, KOBİ'lere yönelik eğitim odaklı bir bug
-bounty programı. Hedefler gerçek, sistemler üretimde, süreç protokole ve gizlilik
-taahhüdüne bağlı.
+- **Web güvenliği** · Ana çalışma alanım web uygulamalarında güvenlik araştırması ve bulgu raporlama. HackerOne ve Bugcrowd’daki programlarla da ilgileniyorum.
+- **Mobil güvenlik** · Android uygulamalarının statik ve dinamik analizi ile yerel kütüphaneler üzerine çalışarak bu alanda uzmanlaşmayı hedefliyorum.
+- **Tersine mühendislik** · PE, ELF ve .NET uygulamalarının yapısını inceliyorum.
+- **Adli bilişim** · Disk ve bellek görüntüleriyle ağ trafiği kayıtlarını inceliyorum.
+- **Gömülü sistemler ve IoT** · ESP32, LoRa ve sensörlerle veri toplayan ve ileten sistemler geliştiriyorum.
 
-Saha testlerine bizzat katılıyorum, bulduğum açıkları CVSS v3.1 metodolojisiyle
-puanlayıp koordinatör onayıyla raporluyorum. En yüksek bulgu seviyem
-**kritik (CVSS ≥ 7.5)**.
+## 🚀 Projelerim
 
-> Hedef bilgileri ve bulgu detayları gizlilik taahhüdü kapsamındadır.
+| Proje | Ne işe yarıyor? | Teknolojiler |
+|:---|:---|:---|
+| [**OpenClass**](https://github.com/selmancuzdan42/openclass) | Okul laboratuvarlarında yerel ağ üzerinden ekran takibi, dosya paylaşımı ve sınıf yönetimi sağlıyor. | Rust |
+| [**roboTR**](https://github.com/selmancuzdan42/roboTR) | Türkçe robotik komutlarını Arduino C++ koduna çeviriyor, derliyor ve karta yüklüyor. | JavaScript · Arduino |
+| [**KodTR**](https://github.com/selmancuzdan42/KodTR) | Türkçe yazılan kodu Python, C# veya JavaScript’e çeviriyor. Kendi editörü ve Pardus için bir `.deb` paketi var. | Python · PyQt6 |
+| [**RollbackX**](https://github.com/selmancuzdan42/rollbacktx) | Pardus’ta Btrfs, LVM Thin ve Rsync ile sistemin anlık görüntülerini komut satırından veya grafik arayüzden yönetiyor. | Rust · GTK4 |
+| [**Akıllı Kalem**](https://github.com/selmancuzdan42/akillikalem) | Linux’ta doğrudan ekran üzerine çizim yapmayı ve not almayı sağlıyor. | C++17 · Qt6 |
+| [**PardusLock**](https://github.com/selmancuzdan42/parduslock) | Pardus çalıştıran akıllı tahtalar için ekran kilidi sunuyor. | JavaScript |
+| [**CTF-Tools**](https://github.com/selmancuzdan42/CTF-Tools) | Web, tersine mühendislik ve adli bilişim yarışmaları için yazdığım yardımcı betikleri bir araya getiriyor. | Python |
+| **QuakeGuard** | Deprem sonrası arama kurtarma çalışmalarına yönelik bileklik. Konum, nabız ve ivme verilerini LoRa ile aktarıyor. Veriler Android uygulamasından izlenebiliyor. | ESP32 · LoRa 868 MHz · Android |
 
----
+[Tüm GitHub depolarım](https://github.com/selmancuzdan42?tab=repositories)
 
-## 🚀 Projeler
+## 💻 Diller ve araçlar
 
-| Proje | Ne yapar | Stack |
-|:--|:--|:--|
-| [**roboTR**](https://github.com/selmancuzdan42/roboTR) | Türkçe robotik kodlama dili ve IDE'si — Türkçe kodu Arduino C++'a çevirir, derler, karta yükler | JavaScript |
-| [**KodTR**](https://github.com/selmancuzdan42/KodTR) | Türkçe mini programlama dili — Python, C# ve JavaScript'e çevirir; PyQt6 IDE, Pardus `.deb` paketi | Python |
-| [**RollbackX**](https://github.com/selmancuzdan42/rollbacktx) | Pardus için sistem snapshot yöneticisi — Btrfs, LVM Thin, Rsync; CLI + GTK4 | Rust |
-| [**Akıllı Kalem**](https://github.com/selmancuzdan42/akillikalem) | Linux için ekran üzerine çizim/anotasyon aracı, tek binary | C++17 · Qt6 |
-| [**PardusLock**](https://github.com/selmancuzdan42/parduslock) | Akıllı tahtalardaki Pardus kurulumları için kilit sistemi | JavaScript |
-| [**CTF-Tools**](https://github.com/selmancuzdan42/CTF-Tools) | Web, reverse ve forensics için yardımcı script koleksiyonu | Python |
-| **QuakeGuard** | Deprem sonrası arama kurtarma bilekliği — GPS/nabız/ivme verisini LoRa ile yayınlar, Android'den takip edilir | ESP32 · LoRa 868MHz · Android |
+![Python, C#, Java, C++, Rust, Bash, JavaScript, HTML, CSS ve Arduino](https://skillicons.dev/icons?i=python,cs,java,cpp,rust,bash,js,html,css,arduino&perline=5)
 
-**Write-up'lar:** [ISUCTF](https://github.com/selmancuzdan42/isuctfwriteup) · [PİTO CTF eğitici sorular](https://github.com/selmancuzdan42/PitoCTF-EgiticiSorular-)
+<details>
+<summary><strong>Alanlara göre kullandığım araçlar</strong></summary>
 
----
+| Alan | Araçlar |
+|:---|:---|
+| Web | Burp Suite · Caido · mitmproxy · ffuf · feroxbuster · sqlmap · nuclei · katana |
+| Mobil | Frida · objection · jadx · apktool · MobSF · adb · scrcpy · Android Studio AVD |
+| Tersine mühendislik | Ghidra · IDA · radare2 · Rizin · x64dbg · binwalk · GDB |
+| Ağ | Wireshark · tshark · Nmap · Masscan |
+| Adli bilişim | Volatility 3 · Autopsy · The Sleuth Kit · foremost · binwalk · python-evtx |
+| CTF | pwntools · ROPgadget · GDB · pwndbg · hashcat · John the Ripper |
+| Sistem ve geliştirme | Linux (CachyOS, Kali, Pardus) · Docker · Git |
 
-## 💻 Diller
+</details>
 
-<img src="https://skillicons.dev/icons?i=python,cs,java,cpp,rust,bash,js,html,css,arduino" />
+## 📊 GitHub istatistiklerim
 
----
-
-## 🧰 Araçlar
-
-**Mobil** — Frida · objection · jadx · apktool · MobSF · adb · scrcpy · Android Studio AVD
-**Web** — Burp Suite · Caido · mitmproxy · ffuf · feroxbuster · sqlmap · nuclei · katana
-**Reverse** — Ghidra · IDA · radare2 · rizin · x64dbg · binwalk · GDB
-**Network** — Wireshark · tshark · Nmap · Masscan
-**Forensics** — Volatility 3 · Autopsy · Sleuthkit · foremost · binwalk · python-evtx
-**Exploit** — pwntools · ROPgadget · GDB-pwndbg · hashcat · john
-**Sistem** — Linux (CachyOS / Kali / Pardus) · Docker · Git
-
----
-
-## 📊 İstatistikler
-
-![Stats](https://github-readme-stats.vercel.app/api?username=selmancuzdan42&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=selmancuzdan42&layout=compact&theme=tokyonight&hide_border=true)
-
----
+![Selman’ın GitHub istatistikleri](https://github-readme-stats.vercel.app/api?username=selmancuzdan42&show_icons=true&theme=tokyonight&hide_border=true)
+![Depolarımda en çok kullandığım diller](https://github-readme-stats.vercel.app/api/top-langs/?username=selmancuzdan42&layout=compact&theme=tokyonight&hide_border=true)
 
 ## 📫 İletişim
 
-- 🌐 [selmancuzdan42.github.io](https://selmancuzdan42.github.io)
-- 📧 [selmanfarisicuzdan@gmail.com](mailto:selmanfarisicuzdan@gmail.com)
-- 🔗 [LinkedIn](https://www.linkedin.com/in/selman-c%C3%BCzdan)
-- 🐦 [@Selmanc42](https://x.com/Selmanc42)
-- 📸 [@selman_cuzdan42](https://instagram.com/selman_cuzdan42)
-- 💬 Discord — `fellix__`
+Projelerim veya CTF çözüm yazılarım hakkında konuşmak istersen [e-posta gönderebilirsin](mailto:selmanfarisicuzdan@gmail.com).
+
+[Portfolyo](https://selmancuzdan42.github.io) · [LinkedIn](https://www.linkedin.com/in/selman-c%C3%BCzdan) · [X (@Selmanc42)](https://x.com/Selmanc42) · [Instagram (@selman_cuzdan42)](https://instagram.com/selman_cuzdan42) · Discord `fellix__`
